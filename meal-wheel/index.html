@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Meal Wheel - Preferences</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>The Meal Wheel</h1>
+      <p class="subtitle">Pick your preferences first, then go to the wheel.</p>
+
+      <section class="card">
+        <h2>Choose preferences</h2>
+
+        <div class="filters">
+          <div class="filter-block">
+            <h3>Style</h3>
+            <div id="styleOptions" class="option-grid"></div>
+          </div>
+
+          <div class="filter-block">
+            <h3>Type</h3>
+            <div id="typeOptions" class="option-grid"></div>
+          </div>
+
+          <div class="filter-block">
+            <h3>Max time to make (minutes)</h3>
+            <input id="maxTimeInput" type="number" min="5" step="5" placeholder="No limit" />
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="startFilteredButton" type="button">Go to Wheel with Preferences</button>
+          <button id="startAllButton" type="button" class="secondary">Go to Wheel with Everything</button>
+        </div>
+
+        <p id="statusText" class="status"></p>
+      </section>
+    </main>
+
+    <script src="preferences.js"></script>
+  </body>
+</html>

@@ -1,0 +1,124 @@
+{
+  "meals": [
+    {
+      "name": "Kip Tandoori",
+      "styles": ["Indian", "Spicy"],
+      "types": ["Meat"],
+      "timeMinutes": 35
+    },
+    {
+      "name": "Pasta Pesto",
+      "styles": ["Italian", "Comfort"],
+      "types": ["Vegetarian"],
+      "timeMinutes": 20
+    },
+    {
+      "name": "Pasta Bolognese",
+      "styles": ["Italian", "Comfort"],
+      "types": ["Meat"],
+      "timeMinutes": 30
+    },
+    {
+      "name": "Pizza",
+      "styles": ["Italian", "Fast Food"],
+      "types": ["Meat"],
+      "timeMinutes": 25
+    },
+    {
+      "name": "Kip Schnitzel",
+      "styles": ["European", "Classic"],
+      "types": ["Meat"],
+      "timeMinutes": 30
+    },
+    {
+      "name": "Salade met Vlees",
+      "styles": ["Healthy", "Light"],
+      "types": ["Meat"],
+      "timeMinutes": 15
+    },
+    {
+      "name": "Pasta Salade",
+      "styles": ["Healthy", "Light"],
+      "types": ["Vegetarian"],
+      "timeMinutes": 20
+    },
+    {
+      "name": "Patat",
+      "styles": ["Fast Food"],
+      "types": ["Vegetarian"],
+      "timeMinutes": 20
+    },
+    {
+      "name": "Lasagne",
+      "styles": ["Italian", "Comfort"],
+      "types": ["Meat"],
+      "timeMinutes": 50
+    },
+    {
+      "name": "Wraps",
+      "styles": ["Mexican", "Quick"],
+      "types": ["Meat"],
+      "timeMinutes": 20
+    },
+    {
+      "name": "BBQ",
+      "styles": ["Grill", "Weekend"],
+      "types": ["Meat"],
+      "timeMinutes": 60
+    },
+    {
+      "name": "Pannetjes",
+      "styles": ["Dutch", "Comfort"],
+      "types": ["Mixed"],
+      "timeMinutes": 40
+    },
+    {
+      "name": "Gourmetten",
+      "styles": ["Dutch", "Weekend"],
+      "types": ["Mixed"],
+      "timeMinutes": 70
+    },
+    {
+      "name": "AVG",
+      "styles": ["Dutch", "Classic"],
+      "types": ["Meat"],
+      "timeMinutes": 35
+    },
+    {
+      "name": "Roerbak Groenten met Rijst",
+      "styles": ["Asian", "Healthy"],
+      "types": ["Vegetarian"],
+      "timeMinutes": 25
+    },
+    {
+      "name": "Ramen",
+      "styles": ["Japanese", "Comfort"],
+      "types": ["Mixed"],
+      "timeMinutes": 30
+    },
+    {
+      "name": "Falafel Bowl",
+      "styles": ["Middle Eastern", "Healthy"],
+      "types": ["Vegetarian"],
+      "timeMinutes": 25
+    },
+    {
+      "name": "Burrito Bowl",
+      "styles": ["Mexican", "Healthy"],
+      "types": ["Mixed"],
+      "timeMinutes": 30
+    },
+    {
+      "name": "Zalm met Groenten",
+      "styles": ["Healthy", "European"],
+      "types": ["Fish"],
+      "timeMinutes": 25
+    },
+    {
+      "name": "Tomatensoep met Brood",
+      "styles": ["Light", "Comfort"],
+      "types": ["Vegetarian"],
+      "timeMinutes": 20
+    }
+  ]
+}

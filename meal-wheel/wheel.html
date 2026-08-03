@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Meal Wheel - Spin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>The Meal Wheel</h1>
+      <p class="subtitle">Spin and decide tonight's meal.</p>
+
+      <section class="card">
+        <div class="wheel-header">
+          <p id="poolInfo" class="pool-info"></p>
+          <button id="backButton" type="button" class="secondary small">Back to Preferences</button>
+        </div>
+
+        <div class="wheel-wrap">
+          <div class="pointer" aria-hidden="true"></div>
+          <canvas id="mealWheel" width="520" height="520" aria-label="Meal wheel"></canvas>
+        </div>
+
+        <div class="wheel-actions">
+          <button id="spinButton" type="button">Spin the Wheel</button>
+          <button id="removeAndRollButton" type="button" class="danger">Remove Pick + Roll Again</button>
+        </div>
+
+        <p id="result" class="result">Ready when you are.</p>
+      </section>
+    </main>
+
+    <script src="wheel.js"></script>
+  </body>
+</html>
